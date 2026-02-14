@@ -5,7 +5,7 @@ export function cn(...inputs: ClassValue[]) {
   return twMerge(clsx(inputs))
 }
 
-const BASE = process.env.NODE_ENV === "production" ? "/aditi-valentine" : "";
+const BASE = process.env.NODE_ENV === "production" ? "/hitesh-valentine" : "";
 export function asset(path: string) {
   return `${BASE}${path}`;
 }

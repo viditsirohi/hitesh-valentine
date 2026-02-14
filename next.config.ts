@@ -4,7 +4,7 @@ const isProd = process.env.NODE_ENV === "production";
 
 const nextConfig: NextConfig = {
   output: "export",
-  basePath: isProd ? "/aditi-valentine" : "",
+  basePath: isProd ? "/hitesh-valentine" : "",
   images: {
     unoptimized: true,
   },
