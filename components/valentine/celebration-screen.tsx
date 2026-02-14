@@ -2,7 +2,6 @@
 
 import { useEffect } from "react";
 import { fireValentineConfetti } from "@/lib/confetti";
-import { asset } from "@/lib/utils";
 
 export function CelebrationScreen() {
   useEffect(() => {
@@ -31,43 +30,6 @@ export function CelebrationScreen() {
         </p>
       </div>
 
-      {/* Gallery — video is the main attraction, images surround it */}
-      <div className="w-full max-w-lg space-y-4">
-        {/* Hero video — front and center */}
-        <video
-          src={asset("/vid2.mp4")}
-          className="w-full rounded-2xl border-2 border-primary/30 shadow-xl mx-auto"
-          autoPlay
-          muted
-          loop
-          playsInline
-        />
-
-        {/* Images surrounding the video */}
-        {/* eslint-disable @next/next/no-img-element */}
-        <div className="flex gap-3 justify-center">
-          <img
-            src={asset("/image4.jpeg")}
-            alt="Mountain top 💕"
-            className="max-h-44 rounded-xl border-2 border-primary/20 shadow-md"
-          />
-          <img
-            src={asset("/image5.jpeg")}
-            alt="Snow selfie 💕"
-            className="max-h-44 rounded-xl border-2 border-primary/20 shadow-md"
-          />
-        </div>
-
-        <div className="flex justify-center">
-          <img
-            src={asset("/image6.jpeg")}
-            alt="Hiking together 💕"
-            className="max-h-44 rounded-xl border-2 border-primary/20 shadow-md"
-          />
-        </div>
-        {/* eslint-enable @next/next/no-img-element */}
-      </div>
-
       {/* Final message */}
       <div className="space-y-2 mt-4">
         <h2
@@ -76,9 +38,6 @@ export function CelebrationScreen() {
         >
           Happy Valentine&apos;s Day!
         </h2>
-        <p className="text-xl text-foreground font-semibold">
-          I love you, Aditi! ❤️
-        </p>
       </div>
     </div>
   );

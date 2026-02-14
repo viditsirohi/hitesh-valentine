@@ -1,7 +1,6 @@
 "use client";
 
 import { Button } from "@/components/ui/button";
-import { asset } from "@/lib/utils";
 
 interface WelcomeScreenProps {
   onStart: () => void;
@@ -24,19 +23,12 @@ export function WelcomeScreen({ onStart }: WelcomeScreenProps) {
           className="text-4xl md:text-5xl lg:text-6xl font-bold text-primary"
           style={{ fontFamily: "var(--font-dancing), cursive" }}
         >
-          Hey Aditi!
+          Hey You!
         </h1>
         <p className="text-lg md:text-xl text-muted-foreground max-w-md">
           I have a few very important questions for you...
         </p>
       </div>
-
-      {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img
-        src={asset("/image1.jpeg")}
-        alt="Us 💕"
-        className="max-w-64 max-h-80 rounded-2xl border-2 border-primary/20 shadow-lg"
-      />
 
       {/* Start button */}
       <Button
